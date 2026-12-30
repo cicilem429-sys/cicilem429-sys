@@ -2,11 +2,10 @@
 
 我是一名同济大学数学科学学院本科生，正在学习人工智能如何辅助数学研究。
 
-近期课程项目：**智能体驱动的鲁棒众包定位方法探索**。
+## 课程项目 · 图灵图谱
 
-研究内容：将异常观测下的二维定位建模为非线性优化问题，让研究智能体提出方案、调用数值工具检验，并记录失败与修正过程。
+《人工智能与数学》课程大作业。项目用 PatternAgent 研究反应扩散斑图的逆向设计：给定目标斑图，寻找能复现其特征的 Schnakenberg 方程参数，并用数值模拟和独立初值验证结果。
 
-[查看课程项目](https://github.com/cicilem429-sys/robust-localization-agent)
-
-当前完成了六轮离线反馈原型实验，大模型研究智能体的实时运行仍在准备中。代码、实验记录与PDF报告将在项目仓库更新。
-
+- [图灵图谱项目仓库](https://github.com/cicilem429-sys/turing-pattern-atlas)
+- [课程实验报告（PDF）](https://github.com/cicilem429-sys/turing-pattern-atlas/blob/main/基于智能体的反应扩散斑图逆向设计研究.pdf)
+- [终版答辩 PPT](https://github.com/cicilem429-sys/turing-pattern-atlas/blob/main/终版答辩ppt.pptx)
